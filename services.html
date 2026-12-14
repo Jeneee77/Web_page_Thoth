@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Послуги та Рішення | ТОТ Технології</title>
+    <meta name="description"
+        content="Програмні застосунки для обробки інформації з мобільних платформ і дронів. Рішення для агропромислового сектору та транспортної галузі.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="photo_2026-05-04_21-10-30.jpg" alt="Логотип ТОТ Технології">
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Головна</a>
+                <a href="about.html">Про нас</a>
+                <a href="services.html" class="active">Послуги</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <canvas id="particles-canvas"></canvas>
+            <div class="container">
+                <h1>Наші Продукти та R&D</h1>
+                <p>Розробка ПЗ для експлуатації мобільної техніки та дронів</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="content-text reveal" style="text-align: center; max-width: 800px; margin: 0 auto 4rem auto;">
+                    <p style="font-size: 1.2rem; color: var(--text-color);">
+                        "ТОТ технології" займається розробкою ПЗ з фокусом на використання при експлуатації мобільної
+                        техніки, включно дронів для різних сфер промислової діяльності.
+                    </p>
+                </div>
+
+                <h2 class="section-title reveal">Що ми створюємо?</h2>
+                <div class="services-grid reveal-stagger">
+                    <div class="service-card reveal">
+                        <div class="service-icon">📱</div>
+                        <h3>Програмні застосунки</h3>
+                        <p>Рішення, які дозволяють одержувати та обробляти інформацію з давачів, які закріплені на
+                            мобільних платформах, для одержання точної інформації про стан об'єктів.</p>
+                    </div>
+
+                    <div class="service-card reveal">
+                        <div class="service-icon">🌱</div>
+                        <h3>Агропромисловість (ШІ)</h3>
+                        <p>Системи класифікації стану рослин на базі штучного інтелекту для потреб сучасного сільського
+                            господарства. Точне землеробство та моніторинг.</p>
+                    </div>
+
+                    <div class="service-card reveal">
+                        <div class="service-icon">🛫</div>
+                        <h3>Транспортна галузь</h3>
+                        <p>Визначення стану злітно-посадкових смуг (ЗПС) та автоматизоване виявлення сторонніх предметів
+                            для підвищення безпеки та оптимізації процесів.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background-color: var(--white);">
+            <div class="container">
+                <h2 class="section-title reveal">Для кого наші рішення?</h2>
+                <div class="services-grid reveal-stagger">
+                    <div class="service-card reveal" style="background-color: var(--bg-color);">
+                        <div class="service-icon">🌾</div>
+                        <h3>Фермерські господарства</h3>
+                        <p>Оптимізація вирощування врожаю та постійний контроль за посівами за допомогою дронів та
+                            нашого ПЗ.</p>
+                    </div>
+                    <div class="service-card reveal" style="background-color: var(--bg-color);">
+                        <div class="service-icon">🏭</div>
+                        <h3>Агро-промислові компанії</h3>
+                        <p>Масштабні рішення для великого бізнесу, що дозволяють ефективно управляти великими земельними
+                            банками.</p>
+                    </div>
+                    <div class="service-card reveal" style="background-color: var(--bg-color);">
+                        <div class="service-icon">🏗️</div>
+                        <h3>Промислові компанії</h3>
+                        <p>Дистанційне виявлення сторонніх предметів, діагностика стану об'єктів та покриття доріг.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cta-section"
+            style="text-align: center; background-color: var(--primary-light); color: var(--white);">
+            <div class="container">
+                <h2 style="color: var(--white); margin-bottom: 1.5rem;">Готові до співпраці?</h2>
+                <p style="margin-bottom: 2rem; font-size: 1.2rem; color: rgba(255,255,255,0.8);">Зв'яжіться з нами для
+                    обговорення вашого проєкту або замовлення розробки ПЗ.</p>
+                <button onclick="document.getElementById('mail-modal').style.display='flex'" class="btn btn-primary"
+                    style="font-size: 1.1rem; padding: 1rem 3rem;">Замовити тут</button>
+
+                <!-- Modal for email choice -->
+                <div id="mail-modal"
+                    style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 2000; align-items: center; justify-content: center; backdrop-filter: blur(5px);">
+                    <div
+                        style="background: var(--white); padding: 2.5rem 2rem; border-radius: 20px; text-align: center; max-width: 400px; width: 90%; color: var(--text-color); box-shadow: 0 20px 40px rgba(0,0,0,0.3);">
+                        <h3 style="margin-bottom: 1.5rem; color: var(--primary-color); font-size: 1.5rem;">Як Ви бажаєте
+                            зв'язатися?</h3>
+                        <div style="display: flex; flex-direction: column; gap: 1rem;">
+                            <a href="mailto:tot.thoth2025@gmail.com" class="btn btn-primary" style="width: 100%;"
+                                onclick="document.getElementById('mail-modal').style.display='none'">Через поштовий
+                                додаток</a>
+                            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tot.thoth2025@gmail.com"
+                                target="_blank" class="btn btn-outline"
+                                style="width: 100%; color: var(--accent-color); border-color: var(--accent-color);"
+                                onclick="document.getElementById('mail-modal').style.display='none'">Через браузер
+                                (Gmail)</a>
+                            <button onclick="document.getElementById('mail-modal').style.display='none'"
+                                style="margin-top: 1rem; background: none; border: none; font-size: 1rem; color: var(--text-light); cursor: pointer; padding: 0.5rem;">Скасувати</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <img src="photo_2026-05-04_21-10-30.jpg" alt="Логотип ТОТ Технології">
+                        <span>ТОТ ТЕХНОЛОГІЇ</span>
+                    </div>
+                    <p>Розробка ПЗ з фокусом на експлуатацію мобільної техніки та дронів.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Посилання</h4>
+                    <ul>
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="about.html">Про компанію</a></li>
+                        <li><a href="services.html">Продукти та R&D</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Контакти</h4>
+                    <p><a href="mailto:tot.thoth2025@gmail.com">tot.thoth2025@gmail.com</a></p>
+                    <p><a href="https://www.linkedin.com/company/108323254/admin/page-posts/published/" target="_blank"
+                            rel="noopener noreferrer">LinkedIn</a></p>
+                   
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 ТОТ Технології. Всі права захищені.
+				<p>м. Київ, Україна</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Reveal Animation
+        const revealElements = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15 });
+        revealElements.forEach(el => observer.observe(el));
+
+        // =============================================
+        // PARTICLES ANIMATION
+        // =============================================
+        const canvas = document.getElementById('particles-canvas');
+        const ctx = canvas.getContext('2d');
+
+        let particles = [];
+        const PARTICLE_COUNT = 60;
+        const MAX_DISTANCE = 140;
+
+        function resizeCanvas() {
+            const header = document.querySelector('.page-header');
+            canvas.width = header.offsetWidth;
+            canvas.height = header.offsetHeight;
+        }
+
+        function createParticle() {
+            return {
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                vx: (Math.random() - 0.5) * 0.6,
+                vy: (Math.random() - 0.5) * 0.6,
+                radius: Math.random() * 2 + 1,
+                alpha: Math.random() * 0.5 + 0.3
+            };
+        }
+
+        function initParticles() {
+            particles = [];
+            for (let i = 0; i < PARTICLE_COUNT; i++) {
+                particles.push(createParticle());
+            }
+        }
+
+        function drawParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = 0; i < particles.length; i++) {
+                for (let j = i + 1; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+                    if (dist < MAX_DISTANCE) {
+                        const lineAlpha = (1 - dist / MAX_DISTANCE) * 0.3;
+                        ctx.beginPath();
+                        ctx.strokeStyle = 'rgba(201,155,82,' + lineAlpha + ')';
+                        ctx.lineWidth = 0.8;
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+            particles.forEach(function(p) {
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(201,155,82,' + p.alpha + ')';
+                ctx.fill();
+            });
+        }
+
+        function updateParticles() {
+            particles.forEach(function(p) {
+                p.x += p.vx;
+                p.y += p.vy;
+                if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+                if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+            });
+        }
+
+        function animateParticles() {
+            updateParticles();
+            drawParticles();
+            requestAnimationFrame(animateParticles);
+        }
+
+        resizeCanvas();
+        initParticles();
+        animateParticles();
+
+        window.addEventListener('resize', function() {
+            resizeCanvas();
+            initParticles();
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Головна | ТОТ Технології</title>
+    <meta name="description"
+        content="ТОТ технології займається розробкою ПЗ з фокусом на використання при експлуатації мобільної техніки, включно дронів для різних сфер промислової діяльності.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="photo_2026-05-04_21-10-30.jpg" alt="Логотип ТОТ Технології">
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Головна</a>
+                <a href="about.html">Про нас</a>
+                <a href="services.html">Продукти та R&D</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <canvas id="particles-canvas"></canvas>
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Майбутнє <span>Промислових Інновацій</span></h1>
+                    <p>Розробка передового програмного забезпечення для мобільної техніки та дронів. Ми трансформуємо
+                        дані у рішення.</p>
+                    <div class="hero-buttons">
+                        <a href="services.html" class="btn btn-primary">Наші послуги</a>
+                        <a href="about.html" class="btn btn-outline"
+                            style="color: white; border-color: white;">Дізнатись більше</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="photo_2026-05-04_21-09-52.jpg" alt="Thoth Technologies Бачення">
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title reveal">Чому обирають нас?</h2>
+                <div class="content-grid">
+                    <div class="content-image reveal reveal-left">
+                        <!-- Placeholder for drone/agri image, using logo temporarily or styling -->
+                        <div
+                            style="background-color: var(--primary-light); height: 400px; border-radius: 20px; display: flex; align-items: center; justify-content: center; color: var(--accent-color); font-size: 5rem;">
+                            ✈️
+                        </div>
+                    </div>
+                    <div class="content-text reveal reveal-right">
+                        <h3>Експертиза на перетині ІТ та Промисловості</h3>
+                        <p>Перевага нашої компанії - це фахівці з різних галузей та підготовкою в ІТ, які розуміють
+                            технології сучасних агро-, авіа-, та інших промислових галузей.</p>
+                        <p>Ми не просто пишемо код. Ми створюємо рішення, які класифікують стан рослин на базі ШІ для
+                            сільського господарства або визначають стан ЗПС для транспортної галузі.</p>
+                        <a href="about.html" class="btn btn-primary" style="margin-top: 1rem;">Прочитати про нас</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-banner reveal reveal-scale">
+            <div class="container">
+                <p>"ТОТ технології" успішно зареєстровано <span>8 липня 2025 року</span>. Ми відкриті до співпраці!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <img src="photo_2026-05-04_21-10-30.jpg" alt="Логотип ТОТ Технології">
+                        <span>ТОТ ТЕХНОЛОГІЇ</span>
+                    </div>
+                    <p>Розробка ПЗ з фокусом на експлуатацію мобільної техніки та дронів.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Посилання</h4>
+                    <ul>
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="about.html">Про компанію</a></li>
+                        <li><a href="services.html">Продукти та R&D</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Контакти</h4>
+                    <p><a href="mailto:tot.thoth2025@gmail.com">tot.thoth2025@gmail.com</a></p>
+                    <p><a href="https://www.linkedin.com/company/thoth-thoth-technologies/posts/" target="_blank"
+                            rel="noopener noreferrer">LinkedIn</a></p>
+                    
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 ТОТ Технології. Всі права захищені. 
+				<p>м. Київ, Україна</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Reveal Animation
+        const revealElements = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15 });
+        revealElements.forEach(el => observer.observe(el));
+
+        // =============================================
+        // PARTICLES ANIMATION
+        // =============================================
+        const canvas = document.getElementById('particles-canvas');
+        const ctx = canvas.getContext('2d');
+
+        let particles = [];
+        const PARTICLE_COUNT = 80;
+        const MAX_DISTANCE = 140;
+
+        function resizeCanvas() {
+            const hero = document.querySelector('.hero');
+            canvas.width = hero.offsetWidth;
+            canvas.height = hero.offsetHeight;
+        }
+
+        function createParticle() {
+            return {
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                vx: (Math.random() - 0.5) * 0.6,
+                vy: (Math.random() - 0.5) * 0.6,
+                radius: Math.random() * 2 + 1,
+                alpha: Math.random() * 0.5 + 0.3
+            };
+        }
+
+        function initParticles() {
+            particles = [];
+            for (let i = 0; i < PARTICLE_COUNT; i++) {
+                particles.push(createParticle());
+            }
+        }
+
+        function drawParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            for (let i = 0; i < particles.length; i++) {
+                for (let j = i + 1; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+                    if (dist < MAX_DISTANCE) {
+                        const lineAlpha = (1 - dist / MAX_DISTANCE) * 0.3;
+                        ctx.beginPath();
+                        ctx.strokeStyle = 'rgba(201,155,82,' + lineAlpha + ')';
+                        ctx.lineWidth = 0.8;
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+
+            particles.forEach(function(p) {
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(201,155,82,' + p.alpha + ')';
+                ctx.fill();
+            });
+        }
+
+        function updateParticles() {
+            particles.forEach(function(p) {
+                p.x += p.vx;
+                p.y += p.vy;
+                if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+                if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+            });
+        }
+
+        function animateParticles() {
+            updateParticles();
+            drawParticles();
+            requestAnimationFrame(animateParticles);
+        }
+
+        resizeCanvas();
+        initParticles();
+        animateParticles();
+
+        window.addEventListener('resize', function() {
+            resizeCanvas();
+            initParticles();
+        });
+    </script>
+</body>
+
+</html>
