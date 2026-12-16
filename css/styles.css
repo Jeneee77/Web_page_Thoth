@@ -485,13 +485,19 @@ footer {
     font-size: 0.9rem;
     letter-spacing: 1px;
     margin-bottom: 0.5rem;
-    text-transform: uppercase;
 }
 
 .member-info .degree {
     font-size: 0.85rem;
     color: var(--text-light);
     line-height: 1.4;
+}
+
+.member-info .responsibility {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    line-height: 1.5;
+    margin-top: 0.75rem;
 }
 
 /* Responsive */
